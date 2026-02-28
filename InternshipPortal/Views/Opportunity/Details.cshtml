@@ -1,0 +1,235 @@
+﻿@model InternshipPortal.Models.Opportunity
+@{
+    ViewData["Title"] = "Opportunity Details";
+}
+
+<section class="py-5 bg-light-custom">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="card-custom">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div>
+                                <h1 class="text-primary-custom fw-bold mb-2">@Model.Title</h1>
+                                <h5 class="text-secondary mb-0">
+                                    <i class="fas fa-building me-2"></i>@Model.Employer.CompanyName
+                                </h5>
+                            </div>
+                            @if (!string.IsNullOrEmpty(Model.Employer.CompanyLogo))
+                            {
+                                <img src="@Model.Employer.CompanyLogo" alt="Logo" class="rounded" style="width: 80px; height: 80px; object-fit: cover;">
+                            }
+                        </div>
+
+                        <div class="opportunity-meta mb-4">
+                            <span class="meta-item">
+                                <i class="fas fa-briefcase"></i>
+                                @Model.Type
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-money-bill-wave"></i>
+                                @Model.Nature
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                @Model.Mode
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                @Model.Duration
+                            </span>
+                            @if (Model.Stipend.HasValue && Model.Stipend.Value > 0)
+                            {
+                                <span class="meta-item">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    Rs. @Model.Stipend.Value.ToString("N0")
+                                </span>
+                            }
+                        </div>
+
+                        <hr>
+
+                        <h4 class="fw-bold mb-3">
+                            <i class="fas fa-file-alt me-2 text-primary-custom"></i>Description
+                        </h4>
+                        <p class="text-muted mb-4" style="white-space: pre-line;">@Model.Description</p>
+
+                        @if (!string.IsNullOrEmpty(Model.Employer.About))
+                        {
+                            <hr>
+                            <h4 class="fw-bold mb-3">
+                                <i class="fas fa-info-circle me-2 text-primary-custom"></i>About Company
+                            </h4>
+                            <p class="text-muted mb-4">@Model.Employer.About</p>
+                        }
+
+                        @if (!string.IsNullOrEmpty(Model.Employer.Address))
+                        {
+                            <p class="text-muted">
+                                <i class="fas fa-map-marker-alt me-2"></i>
+                                <strong>Location:</strong> @Model.Employer.Address
+                            </p>
+                        }
+                    </div>
+                </div>
+
+                <!-- Application Section -->
+                <div class="card-custom mt-4">
+                    <div class="card-body">
+                        @{
+                            var userRole = Context.Session.GetString("UserRole");
+                            var isStudent = userRole == "Student";
+                            var isLoggedIn = !string.IsNullOrEmpty(userRole);
+                        }
+
+                        @if (!isLoggedIn)
+                        {
+                            <!-- Not Logged In -->
+                            <div class="text-center py-4">
+                                <i class="fas fa-lock fa-3x text-warning mb-3"></i>
+                                <h5 class="fw-bold mb-3">Login Required</h5>
+                                <p class="text-muted mb-4">You need to login or register as a student to apply for this opportunity.</p>
+                                <div class="d-flex gap-3 justify-content-center">
+                                    <a asp-controller="Account" asp-action="Login" class="btn btn-primary-custom">
+                                        <i class="fas fa-sign-in-alt me-2"></i>Login
+                                    </a>
+                                    <a asp-controller="Account" asp-action="Register" class="btn btn-secondary-custom">
+                                        <i class="fas fa-user-plus me-2"></i>Register as Student
+                                    </a>
+                                </div>
+                            </div>
+                        }
+                        else if (!isStudent)
+                        {
+                            <!-- Logged in but not a student -->
+                            <div class="text-center py-4">
+                                <i class="fas fa-info-circle fa-3x text-info mb-3"></i>
+                                <h5 class="fw-bold mb-3">Students Only</h5>
+                                <p class="text-muted">Only students can apply for opportunities. You are currently logged in as @userRole.</p>
+                            </div>
+                        }
+                        else if (ViewBag.HasApplied == true)
+                        {
+                            <!-- Already Applied -->
+                            <div class="text-center py-4">
+                                <i class="fas fa-check-circle fa-3x text-success mb-3"></i>
+                                <h5 class="fw-bold mb-3">Application Submitted</h5>
+                                <p class="text-muted mb-4">You have already applied for this opportunity. Track your application status from your dashboard.</p>
+                                <a asp-controller="Student" asp-action="ApplicationStatus" class="btn btn-primary-custom">
+                                    <i class="fas fa-eye me-2"></i>View Application Status
+                                </a>
+                            </div>
+                        }
+                        else
+                        {
+                            <!-- Can Apply -->
+                            <div class="text-center py-4">
+                                <i class="fas fa-paper-plane fa-3x text-primary-custom mb-3"></i>
+                                <h5 class="fw-bold mb-3">Ready to Apply?</h5>
+                                <p class="text-muted mb-4">Submit your application for this opportunity. The employer will review your profile and get back to you.</p>
+                                <form asp-action="Apply" method="post">
+                                    <input type="hidden" name="id" value="@Model.OpportunityId" />
+                                    <button type="submit" class="btn btn-primary-custom btn-lg" onclick="return confirm('Are you sure you want to apply for this opportunity?')">
+                                        <i class="fas fa-paper-plane me-2"></i>Apply Now
+                                    </button>
+                                </form>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="col-lg-4">
+                <div class="card-custom mb-4">
+                    <div class="card-header">
+                        <i class="fas fa-info-circle me-2"></i>Opportunity Summary
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <strong class="d-block mb-2">Type:</strong>
+                            <span class="badge bg-info">@Model.Type</span>
+                        </div>
+                        <div class="mb-3">
+                            <strong class="d-block mb-2">Nature:</strong>
+                            <span class="badge bg-secondary">@Model.Nature</span>
+                        </div>
+                        <div class="mb-3">
+                            <strong class="d-block mb-2">Work Mode:</strong>
+                            <span class="badge bg-primary">@Model.Mode</span>
+                        </div>
+                        <div class="mb-3">
+                            <strong class="d-block mb-2">Duration:</strong>
+                            <p class="mb-0">@Model.Duration</p>
+                        </div>
+                        @if (Model.Stipend.HasValue && Model.Stipend.Value > 0)
+                        {
+                            <div class="mb-3">
+                                <strong class="d-block mb-2">Stipend:</strong>
+                                <p class="mb-0 text-success fw-bold">Rs. @Model.Stipend.Value.ToString("N0")</p>
+                            </div>
+                        }
+                        <div class="mb-3">
+                            <strong class="d-block mb-2">Posted On:</strong>
+                            <p class="mb-0">@Model.PostedDate.ToString("MMMM dd, yyyy")</p>
+                        </div>
+                        <div>
+                            <strong class="d-block mb-2">Total Applications:</strong>
+                            <p class="mb-0">
+                                <span class="badge bg-warning text-dark">@Model.Applications.Count applicants</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-custom">
+                    <div class="card-header">
+                        <i class="fas fa-building me-2"></i>About Company
+                    </div>
+                    <div class="card-body text-center">
+                        @if (!string.IsNullOrEmpty(Model.Employer.CompanyLogo))
+                        {
+                            <img src="@Model.Employer.CompanyLogo" alt="Logo" class="profile-image mb-3">
+                        }
+                        else
+                        {
+                            <div class="profile-image d-flex align-items-center justify-content-center bg-light mx-auto mb-3">
+                                <i class="fas fa-building fa-3x text-muted"></i>
+                            </div>
+                        }
+                        <h5 class="fw-bold mb-2">@Model.Employer.CompanyName</h5>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-envelope me-2"></i>@Model.Employer.Email
+                        </p>
+                        <p class="text-muted">
+                            <i class="fas fa-phone me-2"></i>@Model.Employer.Phone
+                        </p>
+                        @if (!string.IsNullOrEmpty(Model.Employer.Address))
+                        {
+                            <hr>
+                            <p class="text-muted mb-0">
+                                <i class="fas fa-map-marker-alt me-2"></i>@Model.Employer.Address
+                            </p>
+                        }
+                    </div>
+                </div>
+
+                <!-- Related Opportunities -->
+                <div class="card-custom mt-4">
+                    <div class="card-header">
+                        <i class="fas fa-lightbulb me-2"></i>More Opportunities
+                    </div>
+                    <div class="card-body">
+                        <a asp-action="Internships" class="btn btn-outline-primary w-100 mb-2">
+                            <i class="fas fa-search me-2"></i>Browse Internships
+                        </a>
+                        <a asp-action="FreelancingTasks" class="btn btn-outline-secondary w-100">
+                            <i class="fas fa-tasks me-2"></i>Browse Freelancing
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

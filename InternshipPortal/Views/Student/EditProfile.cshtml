@@ -1,0 +1,222 @@
+﻿@model InternshipPortal.Models.Student
+@{
+    ViewData["Title"] = "Edit Profile";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+@section Sidebar {
+    <a class="sidebar-link" asp-action="Dashboard">
+        <i class="fas fa-tachometer-alt"></i>Dashboard
+    </a>
+    <a class="sidebar-link active" asp-action="EditProfile">
+        <i class="fas fa-user-edit"></i>Edit Profile
+    </a>
+    <a class="sidebar-link" asp-action="ApplicationStatus">
+        <i class="fas fa-file-alt"></i>Application Status
+    </a>
+    <a class="sidebar-link" asp-controller="Opportunity" asp-action="Internships">
+        <i class="fas fa-search"></i>Browse Opportunities
+    </a>
+}
+
+<div class="container-fluid">
+    <h1 class="mb-4 text-primary-custom fw-bold">
+        <i class="fas fa-user-edit me-2"></i>Edit Profile
+    </h1>
+
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card-custom">
+                <div class="card-header">
+                    <i class="fas fa-info-circle me-2"></i>Update Your Information
+                </div>
+                <div class="card-body">
+                    <form asp-action="EditProfile" method="post" enctype="multipart/form-data">
+                        <input type="hidden" name="StudentId" value="@Model.StudentId" />
+
+                        <div class="mb-3">
+                            <label class="form-label-custom">Full Name <span class="text-danger">*</span></label>
+                            <input type="text" name="FullName" value="@Model.FullName" class="form-control form-control-custom" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label-custom">Phone <span class="text-danger">*</span></label>
+                            <input type="tel" name="Phone" value="@Model.Phone" class="form-control form-control-custom" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label-custom">Skills</label>
+                            <input type="text" name="Skills" value="@Model.Skills" class="form-control form-control-custom" placeholder="e.g., Python, Java, Web Development" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label-custom">Bio</label>
+                            <textarea name="Bio" class="form-control form-control-custom" rows="4" placeholder="Tell us about yourself">@Model.Bio</textarea>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <h5 class="mb-3 text-primary-custom">
+                            <i class="fas fa-upload me-2"></i>Upload Files
+                        </h5>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label-custom">Profile Picture</label>
+                                <input type="file" name="ProfilePicture" class="form-control form-control-custom" accept="image/*" />
+                                @if (!string.IsNullOrEmpty(Model.ProfilePicture))
+                                {
+                                    <small class="text-muted d-block mt-1">
+                                        <i class="fas fa-check-circle text-success"></i> Current file exists
+                                    </small>
+                                }
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label-custom">Resume/CV (PDF, DOC, DOCX)</label>
+                                <input type="file" name="Resume" class="form-control form-control-custom" accept=".pdf,.doc,.docx" />
+                                @if (!string.IsNullOrEmpty(Model.ResumePath))
+                                {
+                                    <small class="text-muted d-block mt-1">
+                                        <i class="fas fa-check-circle text-success"></i> Current file:
+                                        <a href="@Model.ResumePath" target="_blank">View</a>
+                                    </small>
+                                }
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label-custom">CNIC Front Image</label>
+                                <input type="file" name="CNICFrontImage" class="form-control form-control-custom" accept="image/*" />
+                                @if (!string.IsNullOrEmpty(Model.CNICFrontImage))
+                                {
+                                    <small class="text-muted d-block mt-1">
+                                        <i class="fas fa-check-circle text-success"></i> Current file exists
+                                    </small>
+                                }
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label-custom">CNIC Back Image</label>
+                                <input type="file" name="CNICBackImage" class="form-control form-control-custom" accept="image/*" />
+                                @if (!string.IsNullOrEmpty(Model.CNICBackImage))
+                                {
+                                    <small class="text-muted d-block mt-1">
+                                        <i class="fas fa-check-circle text-success"></i> Current file exists
+                                    </small>
+                                }
+                            </div>
+                        </div>
+
+                        <div class="alert alert-info-custom mt-3">
+                            <i class="fas fa-info-circle me-2"></i>
+                            <strong>Note:</strong> Upload new files to replace existing ones, or leave empty to keep current files.
+                        </div>
+
+                        <div class="mt-4">
+                            <button type="submit" class="btn btn-primary-custom">
+                                <i class="fas fa-save me-2"></i>Update Profile
+                            </button>
+                            <a asp-action="Dashboard" class="btn btn-outline-secondary">
+                                <i class="fas fa-times me-2"></i>Cancel
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card-custom">
+                <div class="card-header">
+                    <i class="fas fa-user-circle me-2"></i>Current Profile
+                </div>
+                <div class="card-body text-center">
+                    @if (!string.IsNullOrEmpty(Model.ProfilePicture))
+                    {
+                        <img src="@Model.ProfilePicture?v=@DateTime.Now.Ticks" alt="Profile" class="profile-image mb-3">
+                    }
+                    else
+                    {
+                        <div class="profile-image d-flex align-items-center justify-content-center bg-light mx-auto mb-3">
+                            <i class="fas fa-user fa-3x text-muted"></i>
+                        </div>
+                    }
+                    <h5 class="fw-bold">@Model.FullName</h5>
+                    <p class="text-muted mb-2">@Model.Email</p>
+                    <p class="text-muted">@Model.Phone</p>
+
+                    @if (!string.IsNullOrEmpty(Model.Skills))
+                    {
+                        <hr>
+                        <p class="mb-0"><strong>Skills:</strong></p>
+                        <p class="text-muted">@Model.Skills</p>
+                    }
+
+                    @if (!string.IsNullOrEmpty(Model.ResumePath))
+                    {
+                        <hr>
+                        <a href="@Model.ResumePath" target="_blank" class="btn btn-sm btn-primary-custom">
+                            <i class="fas fa-file-pdf me-1"></i>Download Resume
+                        </a>
+                    }
+                </div>
+            </div>
+
+            @if (!string.IsNullOrEmpty(Model.CNICFrontImage) || !string.IsNullOrEmpty(Model.CNICBackImage))
+            {
+                <div class="card-custom mt-3">
+                    <div class="card-header">
+                        <i class="fas fa-id-card me-2"></i>CNIC Documents
+                    </div>
+                    <div class="card-body">
+                        @if (!string.IsNullOrEmpty(Model.CNICFrontImage))
+                        {
+                            <p class="mb-2"><strong>CNIC Front:</strong></p>
+                            <img src="@Model.CNICFrontImage?v=@DateTime.Now.Ticks" alt="CNIC Front" class="img-fluid rounded mb-3">
+                        }
+                        @if (!string.IsNullOrEmpty(Model.CNICBackImage))
+                        {
+                            <p class="mb-2"><strong>CNIC Back:</strong></p>
+                            <img src="@Model.CNICBackImage?v=@DateTime.Now.Ticks" alt="CNIC Back" class="img-fluid rounded">
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        // Show file name when selected
+        document.getElementById('profilePicInput').addEventListener('change', function(e) {
+            if(e.target.files.length > 0) {
+                console.log('Profile picture selected: ' + e.target.files[0].name);
+            }
+        });
+
+        document.getElementById('resumeInput').addEventListener('change', function(e) {
+            if(e.target.files.length > 0) {
+                console.log('Resume selected: ' + e.target.files[0].name);
+            }
+        });
+
+        document.getElementById('cnicFrontInput').addEventListener('change', function(e) {
+            if(e.target.files.length > 0) {
+                console.log('CNIC Front selected: ' + e.target.files[0].name);
+            }
+        });
+
+        document.getElementById('cnicBackInput').addEventListener('change', function(e) {
+            if(e.target.files.length > 0) {
+                console.log('CNIC Back selected: ' + e.target.files[0].name);
+            }
+        });
+    </script>
+}

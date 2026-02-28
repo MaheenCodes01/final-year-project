@@ -1,0 +1,175 @@
+﻿@{
+    ViewData["Title"] = "Register";
+}
+
+<section class="py-5 bg-light-custom">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card-custom">
+                    <div class="card-body p-5">
+                        <h2 class="text-center mb-4 text-primary-custom fw-bold">
+                            <i class="fas fa-user-plus me-2"></i>Create Your Account
+                        </h2>
+
+                        <!-- Toggle Switch -->
+                        <div class="toggle-switch">
+                            <button type="button" class="toggle-option active" id="studentToggle">
+                                <i class="fas fa-user-graduate me-2"></i>Student
+                            </button>
+                            <button type="button" class="toggle-option" id="employerToggle">
+                                <i class="fas fa-building me-2"></i>Employer
+                            </button>
+                        </div>
+
+                        <!-- Student Registration Form -->
+                        <div id="studentForm">
+                            <form asp-action="RegisterStudent" method="post" enctype="multipart/form-data">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Full Name <span class="text-danger">*</span></label>
+                                        <input type="text" name="FullName" class="form-control form-control-custom" required />
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Email <span class="text-danger">*</span></label>
+                                        <input type="email" name="Email" class="form-control form-control-custom" required />
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Password <span class="text-danger">*</span></label>
+                                        <input type="password" name="Password" class="form-control form-control-custom" minlength="6" required />
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Confirm Password <span class="text-danger">*</span></label>
+                                        <input type="password" name="ConfirmPassword" class="form-control form-control-custom" required />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label-custom">Phone <span class="text-danger">*</span></label>
+                                    <input type="tel" name="Phone" class="form-control form-control-custom" required />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label-custom">Skills</label>
+                                    <input type="text" name="Skills" class="form-control form-control-custom" placeholder="e.g., Python, Java, Web Development" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label-custom">Bio</label>
+                                    <textarea name="Bio" class="form-control form-control-custom" rows="3" placeholder="Tell us about yourself"></textarea>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-4 mb-3">
+                                        <label class="form-label-custom">Profile Picture</label>
+                                        <input type="file" name="ProfilePicture" class="form-control form-control-custom" accept="image/*" />
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <label class="form-label-custom">CNIC Front</label>
+                                        <input type="file" name="CNICFrontImage" class="form-control form-control-custom" accept="image/*" />
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <label class="form-label-custom">CNIC Back</label>
+                                        <input type="file" name="CNICBackImage" class="form-control form-control-custom" accept="image/*" />
+                                    </div>
+                                    <!-- NEW: Resume Upload -->
+                                    <div class="col-md-3 mb-3">
+                                        <label class="form-label-custom">Resume/CV</label>
+                                        <input type="file" name="Resume" class="form-control form-control-custom" accept=".pdf,.doc,.docx" required />
+                                        <small class="text-muted">PDF, DOC, DOCX only</small>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary-custom w-100 mt-3">
+                                    <i class="fas fa-user-plus me-2"></i>Register as Student
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Employer Registration Form -->
+                        <div id="employerForm" style="display: none;">
+                            <form asp-action="RegisterEmployer" method="post" enctype="multipart/form-data">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Company Name <span class="text-danger">*</span></label>
+                                        <input type="text" name="CompanyName" class="form-control form-control-custom" required />
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Email <span class="text-danger">*</span></label>
+                                        <input type="email" name="Email" class="form-control form-control-custom" required />
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Password <span class="text-danger">*</span></label>
+                                        <input type="password" name="Password" class="form-control form-control-custom" minlength="6" required />
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Confirm Password <span class="text-danger">*</span></label>
+                                        <input type="password" name="ConfirmPassword" class="form-control form-control-custom" required />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label-custom">Phone <span class="text-danger">*</span></label>
+                                    <input type="tel" name="Phone" class="form-control form-control-custom" required />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label-custom">About Company</label>
+                                    <textarea name="About" class="form-control form-control-custom" rows="3" placeholder="Describe your company"></textarea>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label-custom">Address</label>
+                                    <input type="text" name="Address" class="form-control form-control-custom" placeholder="Company address" />
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Company Logo</label>
+                                        <input type="file" name="CompanyLogo" class="form-control form-control-custom" accept="image/*" />
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label-custom">Registration Document</label>
+                                        <input type="file" name="CompanyRegistrationDocument" class="form-control form-control-custom" accept=".pdf,.doc,.docx" />
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-secondary-custom w-100 mt-3">
+                                    <i class="fas fa-building me-2"></i>Register as Employer
+                                </button>
+                            </form>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <p class="mb-0">Already have an account? <a asp-action="Login" class="text-primary-custom fw-bold">Login here</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        document.getElementById('studentToggle').addEventListener('click', function() {
+            document.getElementById('studentToggle').classList.add('active');
+            document.getElementById('employerToggle').classList.remove('active');
+            document.getElementById('studentForm').style.display = 'block';
+            document.getElementById('employerForm').style.display = 'none';
+        });
+
+        document.getElementById('employerToggle').addEventListener('click', function() {
+            document.getElementById('employerToggle').classList.add('active');
+            document.getElementById('studentToggle').classList.remove('active');
+            document.getElementById('employerForm').style.display = 'block';
+            document.getElementById('studentForm').style.display = 'none';
+        });
+    </script>
+}

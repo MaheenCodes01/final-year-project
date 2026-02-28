@@ -1,0 +1,906 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\shared\\_dashboardlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\shared\\_dashboardlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\admin\\manageopportunities.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\admin\\manageopportunities.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\controllers\\opportunitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\controllers\\opportunitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\employer\\manageposts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\employer\\manageposts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\admin\\viewstudentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\admin\\viewstudentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\viewmodels\\opportunityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\viewmodels\\opportunityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\opportunity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\opportunity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\student\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\student\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\student\\applicationstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\student\\applicationstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\opportunity\\internships.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\opportunity\\internships.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\opportunity\\freelancingtasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\opportunity\\freelancingtasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\opportunity\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\opportunity\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\employer\\viewapplications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\employer\\viewapplications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\employer\\postopportunity.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\employer\\postopportunity.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\employer\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\employer\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\employer\\editpost.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\employer\\editpost.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\employer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\employer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\admin\\viewemployerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\admin\\viewemployerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\admin\\pendingemployers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\admin\\pendingemployers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\admin\\allstudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\admin\\allstudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\admin\\allemployers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\admin\\allemployers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\helpers\\fileuploadhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\helpers\\fileuploadhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\filters\\studentauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\filters\\studentauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\filters\\employerauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\filters\\employerauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\filters\\adminauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\filters\\adminauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\data\\sampledataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\data\\sampledataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|c:\\users\\pmls\\source\\repos\\internshipportal\\internshipportal\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876ACB71-2758-4BB1-9A4C-2FFE5E830D96}|InternshipPortal\\InternshipPortal.csproj|solutionrelative:internshipportal\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:59:20.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Opportunity.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Opportunity.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\Opportunity.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Opportunity.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\Opportunity.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:51:48.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "InternshipPortal\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "InternshipPortal\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAMkCAAAAAAAAAAAAANECAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-17T13:43:39.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_DashboardLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\_DashboardLayout.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Shared\\_DashboardLayout.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\_DashboardLayout.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Shared\\_DashboardLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:02:09.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAUwJ4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:02:22.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManageOpportunities.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\ManageOpportunities.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Admin\\ManageOpportunities.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\ManageOpportunities.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Admin\\ManageOpportunities.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAwEgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:56:37.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "InternshipPortal\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:46:46.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Student.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\Student.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA+wDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:51:58.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:51:38.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:59:31.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManagePosts.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\ManagePosts.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Employer\\ManagePosts.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\ManagePosts.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Employer\\ManagePosts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:58:28.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OpportunityController.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\OpportunityController.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Controllers\\OpportunityController.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\OpportunityController.cs",
+              "RelativeToolTip": "InternshipPortal\\Controllers\\OpportunityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:44:32.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "InternshipPortal\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAqwMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:43:24.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ViewStudentDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\ViewStudentDetails.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Admin\\ViewStudentDetails.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\ViewStudentDetails.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Admin\\ViewStudentDetails.cshtml",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAANsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:57:26.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\ViewModels\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\ViewModels\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:52:25.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:52:54.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OpportunityViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ViewModels\\OpportunityViewModel.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\ViewModels\\OpportunityViewModel.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ViewModels\\OpportunityViewModel.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\ViewModels\\OpportunityViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:52:44.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:52:34.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Employer.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Employer.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\Employer.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Employer.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\Employer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:51:27.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Application.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\Application.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Application.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\Application.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:50:12.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Models\\Admin.cs",
+              "RelativeToolTip": "InternshipPortal\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:49:51.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:02:52.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:03:02.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "InternshipPortal\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-18T11:03:18.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Student\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Student\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Student\\Dashboard.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Student\\Dashboard.cshtml",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAQwKUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:01:32.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:52:10.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:53:52.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApplicationStatus.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Student\\ApplicationStatus.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Student\\ApplicationStatus.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Student\\ApplicationStatus.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Student\\ApplicationStatus.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAQwHcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:01:21.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Student\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Student\\EditProfile.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Student\\EditProfile.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Student\\EditProfile.cshtml",
+              "ViewState": "AgIAALQAAAAAAAAAAAAQwN0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T13:42:12.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Program.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Program.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Program.cs",
+              "RelativeToolTip": "InternshipPortal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:53:53.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Internships.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Opportunity\\Internships.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Opportunity\\Internships.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Opportunity\\Internships.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Opportunity\\Internships.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAQwHAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:00:48.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FreelancingTasks.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Opportunity\\FreelancingTasks.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Opportunity\\FreelancingTasks.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Opportunity\\FreelancingTasks.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Opportunity\\FreelancingTasks.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAQwHAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T11:00:36.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:59:44.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Opportunity\\Details.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Opportunity\\Details.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Opportunity\\Details.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Opportunity\\Details.cshtml",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAQwOoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:04:20.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ViewApplications.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\ViewApplications.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Employer\\ViewApplications.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\ViewApplications.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Employer\\ViewApplications.cshtml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAQwKQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:58:54.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PostOpportunity.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\PostOpportunity.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Employer\\PostOpportunity.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\PostOpportunity.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Employer\\PostOpportunity.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAQwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:58:40.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EditPost.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\EditPost.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Employer\\EditPost.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\EditPost.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Employer\\EditPost.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:58:02.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Employer\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\Dashboard.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Employer\\Dashboard.cshtml",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAQwKQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:57:51.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Employer\\EditProfile.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Employer\\EditProfile.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Employer\\EditProfile.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAQwIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T13:42:17.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ViewEmployerDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\ViewEmployerDetails.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Admin\\ViewEmployerDetails.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\ViewEmployerDetails.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Admin\\ViewEmployerDetails.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAQwKgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:57:12.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PendingEmployers.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\PendingEmployers.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Admin\\PendingEmployers.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\PendingEmployers.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Admin\\PendingEmployers.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAQwGUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:56:48.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAQwHgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:56:25.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AllStudents.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\AllStudents.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Admin\\AllStudents.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\AllStudents.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Admin\\AllStudents.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwFsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:56:12.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AllEmployers.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\AllEmployers.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Admin\\AllEmployers.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Admin\\AllEmployers.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Admin\\AllEmployers.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwEwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:56:00.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAQwK4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:55:33.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "InternshipPortal\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "InternshipPortal\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T10:55:11.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "InternshipPortal\\appsettings.json",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\appsettings.json",
+              "RelativeToolTip": "InternshipPortal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-18T10:53:31.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FileUploadHelper.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Helpers\\FileUploadHelper.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Helpers\\FileUploadHelper.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Helpers\\FileUploadHelper.cs",
+              "RelativeToolTip": "InternshipPortal\\Helpers\\FileUploadHelper.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAqwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:48:46.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "StudentAuthorizeAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Filters\\StudentAuthorizeAttribute.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Filters\\StudentAuthorizeAttribute.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Filters\\StudentAuthorizeAttribute.cs",
+              "RelativeToolTip": "InternshipPortal\\Filters\\StudentAuthorizeAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:47:45.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "EmployerAuthorizeAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Filters\\EmployerAuthorizeAttribute.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Filters\\EmployerAuthorizeAttribute.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Filters\\EmployerAuthorizeAttribute.cs",
+              "RelativeToolTip": "InternshipPortal\\Filters\\EmployerAuthorizeAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:47:28.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AdminAuthorizeAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Filters\\AdminAuthorizeAttribute.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Filters\\AdminAuthorizeAttribute.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Filters\\AdminAuthorizeAttribute.cs",
+              "RelativeToolTip": "InternshipPortal\\Filters\\AdminAuthorizeAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:47:18.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "InternshipPortal\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAADkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T14:24:42.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SampleDataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Data\\SampleDataSeeder.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Data\\SampleDataSeeder.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Data\\SampleDataSeeder.cs",
+              "RelativeToolTip": "InternshipPortal\\Data\\SampleDataSeeder.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAHUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:52:10.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EmployerController.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\EmployerController.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Controllers\\EmployerController.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\EmployerController.cs",
+              "RelativeToolTip": "InternshipPortal\\Controllers\\EmployerController.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAQwCoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T14:26:18.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "InternshipPortal\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\PMLS\\source\\repos\\InternshipPortal\\InternshipPortal\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "InternshipPortal\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA8wDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:40:08.222Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

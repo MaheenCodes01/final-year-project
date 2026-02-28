@@ -1,0 +1,249 @@
+﻿@model IEnumerable<InternshipPortal.Models.Opportunity>
+@{
+    ViewData["Title"] = "Manage Posts";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+@section Sidebar {
+    <a class="sidebar-link" asp-action="Dashboard">
+        <i class="fas fa-tachometer-alt"></i>Dashboard
+    </a>
+    <a class="sidebar-link" asp-action="PostOpportunity">
+        <i class="fas fa-plus-circle"></i>Post Opportunity
+    </a>
+    <a class="sidebar-link active" asp-action="ManagePosts">
+        <i class="fas fa-list"></i>Manage Posts
+    </a>
+    <a class="sidebar-link" asp-action="EditProfile">
+        <i class="fas fa-building"></i>Edit Profile
+    </a>
+}
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="text-primary-custom fw-bold mb-0">
+            <i class="fas fa-list me-2"></i>Manage Posts
+        </h1>
+        <a asp-action="PostOpportunity" class="btn btn-primary-custom">
+            <i class="fas fa-plus me-2"></i>Post New
+        </a>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row g-4">
+            @foreach (var opp in Model)
+            {
+                <div class="col-lg-6">
+                    <div class="opportunity-card h-100 d-flex flex-column @(!opp.IsActive ? "opacity-50 border-danger" : "")">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="flex-grow-1">
+                                <h5 class="card-title mb-2 @(!opp.IsActive ? "text-decoration-line-through" : "")">
+                                    @opp.Title
+                                </h5>
+                                @if (!opp.IsActive)
+                                {
+                                    <span class="badge bg-danger mb-2">
+                                        <i class="fas fa-ban me-1"></i>Deactivated by Admin
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success mb-2">
+                                        <i class="fas fa-check-circle me-1"></i>Active
+                                    </span>
+                                }
+                            </div>
+                        </div>
+
+                        <p class="text-muted mb-3 flex-grow-1">
+                            @(opp.Description.Length > 150 ? opp.Description.Substring(0, 150) + "..." : opp.Description)
+                        </p>
+
+                        <div class="opportunity-meta mb-3">
+                            <span class="meta-item">
+                                <i class="fas fa-briefcase"></i>
+                                @opp.Type
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-money-bill-wave"></i>
+                                @opp.Nature
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                @opp.Mode
+                            </span>
+                            @if (opp.Stipend.HasValue && opp.Stipend.Value > 0)
+                            {
+                                <span class="meta-item">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    Rs. @opp.Stipend.Value.ToString("N0")
+                                </span>
+                            }
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <div>
+                                <span class="badge bg-primary">
+                                    <i class="fas fa-users me-1"></i>@opp.Applications.Count Applicants
+                                </span>
+                            </div>
+                            <div class="d-flex gap-2">
+                                @if (opp.IsActive)
+                                {
+                                    <a asp-action="ViewApplications" asp-route-id="@opp.OpportunityId" class="btn btn-sm btn-info text-white" title="View Applications">
+                                        <i class="fas fa-users"></i>
+                                    </a>
+                                    <a asp-action="EditPost" asp-route-id="@opp.OpportunityId" class="btn btn-sm btn-warning text-white" title="Edit Post">
+                                        <i class="fas fa-edit"></i>
+                                    </a>
+                                    <form asp-action="DeletePost" method="post" class="d-inline">
+                                        <input type="hidden" name="id" value="@opp.OpportunityId" />
+                                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Delete this opportunity?')" title="Delete Post">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </form>
+                                }
+                                else
+                                {
+                                    <span class="text-muted small">
+                                        <i class="fas fa-ban me-1"></i>Deactivated - Contact Admin
+                                    </span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="card-custom">
+            <div class="card-body text-center py-5">
+                <i class="fas fa-inbox fa-5x text-muted mb-4"></i>
+                <h3 class="text-muted mb-3">No Posts Yet</h3>
+                <p class="text-muted mb-4">You haven't posted any opportunities yet. Create your first post to start receiving applications!</p>
+                <a asp-action="PostOpportunity" class="btn btn-primary-custom btn-lg">
+                    <i class="fas fa-plus me-2"></i>Post Your First Opportunity
+                </a>
+            </div>
+        </div>
+    }
+</div>
+
+@* @model IEnumerable<InternshipPortal.Models.Opportunity>
+@{
+    ViewData["Title"] = "Manage Posts";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+@section Sidebar {
+    <a class="sidebar-link" asp-action="Dashboard">
+        <i class="fas fa-tachometer-alt"></i>Dashboard
+    </a>
+    <a class="sidebar-link" asp-action="PostOpportunity">
+        <i class="fas fa-plus-circle"></i>Post Opportunity
+    </a>
+    <a class="sidebar-link active" asp-action="ManagePosts">
+        <i class="fas fa-list"></i>Manage Posts
+    </a>
+    <a class="sidebar-link" asp-action="EditProfile">
+        <i class="fas fa-building"></i>Edit Profile
+    </a>
+}
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="text-primary-custom fw-bold mb-0">
+            <i class="fas fa-list me-2"></i>Manage Posts
+        </h1>
+        <a asp-action="PostOpportunity" class="btn btn-primary-custom">
+            <i class="fas fa-plus me-2"></i>Post New
+        </a>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row g-4">
+            @foreach (var opp in Model)
+            {
+                <div class="col-lg-6">
+                    <div class="opportunity-card @(opp.IsActive ? "" : "opacity-50")">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h5 class="card-title mb-2">@opp.Title</h5>
+                                @if (!opp.IsActive)
+                                {
+                                    <span class="badge bg-secondary">Inactive</span>
+                                }
+                            </div>
+                        </div>
+
+                        <p class="text-muted mb-3">@(opp.Description.Length > 150 ? opp.Description.Substring(0, 150) + "..." : opp.Description)</p>
+
+                        <div class="opportunity-meta mb-3">
+                            <span class="meta-item">
+                                <i class="fas fa-briefcase"></i>
+                                @opp.Type
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-money-bill-wave"></i>
+                                @opp.Nature
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                @opp.Mode
+                            </span>
+                            @if (opp.Stipend.HasValue && opp.Stipend.Value > 0)
+                            {
+                                <span class="meta-item">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    Rs. @opp.Stipend.Value.ToString("N0")
+                                </span>
+                            }
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <span class="badge bg-primary">
+                                    <i class="fas fa-users me-1"></i>@opp.Applications.Count Applicants
+                                </span>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a asp-action="ViewApplications" asp-route-id="@opp.OpportunityId" class="btn btn-sm btn-info text-white">
+                                    <i class="fas fa-users"></i>
+                                </a>
+                                @if (opp.IsActive)
+                                {
+                                    <a asp-action="EditPost" asp-route-id="@opp.OpportunityId" class="btn btn-sm btn-warning text-white">
+                                        <i class="fas fa-edit"></i>
+                                    </a>
+                                    <form asp-action="DeletePost" method="post" class="d-inline">
+                                        <input type="hidden" name="id" value="@opp.OpportunityId" />
+                                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Delete this opportunity?')">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </form>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="card-custom">
+            <div class="card-body text-center py-5">
+                <i class="fas fa-inbox fa-5x text-muted mb-4"></i>
+                <h3 class="text-muted mb-3">No Posts Yet</h3>
+                <p class="text-muted mb-4">You haven't posted any opportunities yet. Create your first post to start receiving applications!</p>
+                <a asp-action="PostOpportunity" class="btn btn-primary-custom btn-lg">
+                    <i class="fas fa-plus me-2"></i>Post Your First Opportunity
+                </a>
+            </div>
+        </div>
+    }
+</div> *@

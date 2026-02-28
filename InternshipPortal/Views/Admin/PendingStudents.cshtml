@@ -1,0 +1,119 @@
+﻿@model IEnumerable<InternshipPortal.Models.Student>
+@{
+    ViewData["Title"] = "Pending Students";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+@section Sidebar {
+    <a class="sidebar-link" asp-action="Dashboard">
+        <i class="fas fa-tachometer-alt"></i>Dashboard
+    </a>
+    <a class="sidebar-link active" asp-action="PendingStudents">
+        <i class="fas fa-user-graduate"></i>Pending Students
+    </a>
+    <a class="sidebar-link" asp-action="PendingEmployers">
+        <i class="fas fa-building"></i>Pending Employers
+    </a>
+    <a class="sidebar-link" asp-action="AllStudents">
+        <i class="fas fa-users"></i>All Students
+    </a>
+    <a class="sidebar-link" asp-action="AllEmployers">
+        <i class="fas fa-briefcase"></i>All Employers
+    </a>
+    <a class="sidebar-link" asp-action="ManageOpportunities">
+        <i class="fas fa-list"></i>Manage Opportunities
+    </a>
+}
+
+<div class="container-fluid">
+    <h1 class="mb-4 text-primary-custom fw-bold">
+        <i class="fas fa-user-graduate me-2"></i>Pending Student Approvals
+    </h1>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row g-4">
+            @foreach (var student in Model)
+            {
+                <div class="col-lg-6">
+                    <div class="card-custom">
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-3 text-center mb-3 mb-md-0">
+                                    @if (!string.IsNullOrEmpty(student.ProfilePicture))
+                                    {
+                                        <img src="@student.ProfilePicture" alt="Profile" class="profile-image">
+                                    }
+                                    else
+                                    {
+                                        <div class="profile-image d-flex align-items-center justify-content-center bg-light">
+                                            <i class="fas fa-user fa-3x text-muted"></i>
+                                        </div>
+                                    }
+                                </div>
+                                <div class="col-md-9">
+                                    <h5 class="fw-bold text-primary-custom mb-2">@student.FullName</h5>
+                                    <p class="mb-1"><i class="fas fa-envelope me-2 text-muted"></i>@student.Email</p>
+                                    <p class="mb-1"><i class="fas fa-phone me-2 text-muted"></i>@student.Phone</p>
+                                    <p class="mb-2"><i class="fas fa-calendar me-2 text-muted"></i>Registered: @student.CreatedDate.ToString("MMM dd, yyyy")</p>
+
+                                    @if (!string.IsNullOrEmpty(student.Skills))
+                                    {
+                                        <p class="mb-2"><strong>Skills:</strong> @student.Skills</p>
+                                    }
+
+                                    @if (!string.IsNullOrEmpty(student.Bio))
+                                    {
+                                        <p class="text-muted mb-3">@(student.Bio.Length > 100 ? student.Bio.Substring(0, 100) + "..." : student.Bio)</p>
+                                    }
+                                    <!-- NEW: Resume Display -->
+                                    @if (!string.IsNullOrEmpty(student.ResumePath))
+                                    {
+                                        <div class="mb-3">
+                                            <a href="@student.ResumePath" target="_blank" class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-file-pdf me-1"></i>View Resume
+                                            </a>
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <div class="mb-3">
+                                            <span class="badge bg-secondary">
+                                                <i class="fas fa-info-circle me-1"></i>No Resume Uploaded
+                                            </span>
+                                        </div>
+                                    }
+
+                                    <div class="d-flex gap-2 flex-wrap">
+                                        <a asp-action="ViewStudentDetails" asp-route-id="@student.StudentId" class="btn btn-sm btn-info text-white">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </a>
+                                        <form asp-action="ApproveStudent" method="post" class="d-inline">
+                                            <input type="hidden" name="id" value="@student.StudentId" />
+                                            <button type="submit" class="btn btn-sm btn-success" onclick="return confirm('Approve this student?')">
+                                                <i class="fas fa-check me-1"></i>Approve
+                                            </button>
+                                        </form>
+                                        <form asp-action="RejectStudent" method="post" class="d-inline">
+                                            <input type="hidden" name="id" value="@student.StudentId" />
+                                            <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Reject this student? This action cannot be undone.')">
+                                                <i class="fas fa-times me-1"></i>Reject
+                                            </button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-info-custom">
+            <i class="fas fa-info-circle me-2"></i>
+            No pending student approvals at the moment.
+        </div>
+    }
+</div>

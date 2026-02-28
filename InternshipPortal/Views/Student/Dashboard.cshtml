@@ -1,0 +1,166 @@
+﻿@model IEnumerable<InternshipPortal.Models.Application>
+@{
+    ViewData["Title"] = "Student Dashboard";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+@section Sidebar {
+    <a class="sidebar-link active" asp-action="Dashboard">
+        <i class="fas fa-tachometer-alt"></i>Dashboard
+    </a>
+    <a class="sidebar-link" asp-action="EditProfile">
+        <i class="fas fa-user-edit"></i>Edit Profile
+    </a>
+    <a class="sidebar-link" asp-action="ApplicationStatus">
+        <i class="fas fa-file-alt"></i>Application Status
+    </a>
+    <a class="sidebar-link" asp-controller="Opportunity" asp-action="Internships">
+        <i class="fas fa-search"></i>Browse Opportunities
+    </a>
+}
+
+<div class="container-fluid">
+    <h1 class="mb-4 text-primary-custom fw-bold">
+        <i class="fas fa-tachometer-alt me-2"></i>Student Dashboard
+    </h1>
+
+    <!-- Stats Cards -->
+    <div class="row g-4 mb-4">
+        <div class="col-lg-3 col-md-6">
+            <div class="stats-card purple">
+                <h3>@ViewBag.TotalApplications</h3>
+                <p>Total Applications</p>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+            <div class="stats-card orange">
+                <h3>@ViewBag.PendingApplications</h3>
+                <p>Pending</p>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+            <div class="stats-card green">
+                <h3>@ViewBag.ApprovedApplications</h3>
+                <p>Approved</p>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+            <div class="stats-card pink">
+                <h3>@ViewBag.RejectedApplications</h3>
+                <p>Rejected</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row g-4 mb-4">
+        <div class="col-md-4">
+            <div class="card-custom text-center">
+                <div class="card-body">
+                    <i class="fas fa-search fa-3x text-primary-custom mb-3"></i>
+                    <h5 class="fw-bold mb-3">Browse Opportunities</h5>
+                    <p class="text-muted mb-3">Discover new internships and freelancing tasks</p>
+                    <a asp-controller="Opportunity" asp-action="Internships" class="btn btn-primary-custom">
+                        <i class="fas fa-arrow-right me-2"></i>Explore Now
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card-custom text-center">
+                <div class="card-body">
+                    <i class="fas fa-user-edit fa-3x text-secondary-custom mb-3"></i>
+                    <h5 class="fw-bold mb-3">Update Profile</h5>
+                    <p class="text-muted mb-3">Keep your profile up to date</p>
+                    <a asp-action="EditProfile" class="btn btn-secondary-custom">
+                        <i class="fas fa-edit me-2"></i>Edit Profile
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card-custom text-center">
+                <div class="card-body">
+                    <i class="fas fa-file-alt fa-3x text-warning mb-3"></i>
+                    <h5 class="fw-bold mb-3">Track Applications</h5>
+                    <p class="text-muted mb-3">Monitor your application status</p>
+                    <a asp-action="ApplicationStatus" class="btn btn-accent-custom">
+                        <i class="fas fa-eye me-2"></i>View Status
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Applications -->
+    <div class="card-custom">
+        <div class="card-header">
+            <i class="fas fa-history me-2"></i>Recent Applications
+        </div>
+        <div class="card-body">
+            @if (Model != null && Model.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Opportunity</th>
+                                <th>Company</th>
+                                <th>Type</th>
+                                <th>Applied Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var app in Model)
+                            {
+                                <tr>
+                                    <td>@app.Opportunity.Title</td>
+                                    <td>@app.Opportunity.Employer.CompanyName</td>
+                                    <td><span class="badge bg-info">@app.Opportunity.Type</span></td>
+                                    <td>@app.DateApplied.ToString("MMM dd, yyyy")</td>
+                                    <td>
+                                        @if (app.Status == "Pending")
+                                        {
+                                            <span class="badge-pending">Pending</span>
+                                        }
+                                        else if (app.Status == "Approved")
+                                        {
+                                            <span class="badge-approved">Approved</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge-rejected">Rejected</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        <a asp-controller="Opportunity" asp-action="Details" asp-route-id="@app.OpportunityId" class="btn btn-sm btn-primary-custom">
+                                            <i class="fas fa-eye"></i>
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+                <div class="text-center mt-3">
+                    <a asp-action="ApplicationStatus" class="btn btn-outline-primary">
+                        View All Applications <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            }
+            else
+            {
+                <div class="text-center py-5">
+                    <i class="fas fa-inbox fa-4x text-muted mb-3"></i>
+                    <h5 class="text-muted">No applications yet</h5>
+                    <p class="text-muted mb-3">Start applying to opportunities to track your progress</p>
+                    <a asp-controller="Opportunity" asp-action="Internships" class="btn btn-primary-custom">
+                        <i class="fas fa-search me-2"></i>Browse Opportunities
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,169 @@
+﻿@model InternshipPortal.Models.Employer
+@{
+    ViewData["Title"] = "Employer Details";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+@section Sidebar {
+    <a class="sidebar-link" asp-action="Dashboard">
+        <i class="fas fa-tachometer-alt"></i>Dashboard
+    </a>
+    <a class="sidebar-link" asp-action="PendingStudents">
+        <i class="fas fa-user-graduate"></i>Pending Students
+    </a>
+    <a class="sidebar-link" asp-action="PendingEmployers">
+        <i class="fas fa-building"></i>Pending Employers
+    </a>
+    <a class="sidebar-link" asp-action="AllStudents">
+        <i class="fas fa-users"></i>All Students
+    </a>
+    <a class="sidebar-link active" asp-action="AllEmployers">
+        <i class="fas fa-briefcase"></i>All Employers
+    </a>
+    <a class="sidebar-link" asp-action="ManageOpportunities">
+        <i class="fas fa-list"></i>Manage Opportunities
+    </a>
+}
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="text-primary-custom fw-bold mb-0">
+            <i class="fas fa-building me-2"></i>Employer Details
+        </h1>
+        <a asp-action="AllEmployers" class="btn btn-outline-secondary">
+            <i class="fas fa-arrow-left me-2"></i>Back to List
+        </a>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-4">
+            <div class="card-custom">
+                <div class="card-body text-center">
+                    @if (!string.IsNullOrEmpty(Model.CompanyLogo))
+                    {
+                        <img src="@Model.CompanyLogo" alt="Logo" class="profile-image mb-3">
+                    }
+                    else
+                    {
+                        <div class="profile-image d-flex align-items-center justify-content-center bg-light mx-auto mb-3">
+                            <i class="fas fa-building fa-3x text-muted"></i>
+                        </div>
+                    }
+                    <h4 class="fw-bold mb-2">@Model.CompanyName</h4>
+                    <p class="text-muted mb-3">Employer</p>
+                    <span class="badge-approved">Approved Account</span>
+                </div>
+            </div>
+
+            @if (!string.IsNullOrEmpty(Model.CompanyRegistrationDocument))
+            {
+                <div class="card-custom mt-3">
+                    <div class="card-header">
+                        <i class="fas fa-file-alt me-2"></i>Registration Document
+                    </div>
+                    <div class="card-body text-center">
+                        <a href="@Model.CompanyRegistrationDocument" target="_blank" class="btn btn-primary-custom">
+                            <i class="fas fa-download me-2"></i>View Document
+                        </a>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="col-lg-8">
+            <div class="card-custom mb-4">
+                <div class="card-header">
+                    <i class="fas fa-info-circle me-2"></i>Company Information
+                </div>
+                <div class="card-body">
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <strong>Email:</strong>
+                            <p class="text-muted">@Model.Email</p>
+                        </div>
+                        <div class="col-md-6">
+                            <strong>Phone:</strong>
+                            <p class="text-muted">@Model.Phone</p>
+                        </div>
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <strong>Registration Date:</strong>
+                            <p class="text-muted">@Model.CreatedDate.ToString("MMMM dd, yyyy")</p>
+                        </div>
+                        <div class="col-md-6">
+                            <strong>Status:</strong>
+                            <p><span class="badge-approved">Approved</span></p>
+                        </div>
+                    </div>
+                    @if (!string.IsNullOrEmpty(Model.Address))
+                    {
+                        <div class="mb-3">
+                            <strong>Address:</strong>
+                            <p class="text-muted">@Model.Address</p>
+                        </div>
+                    }
+                    @if (!string.IsNullOrEmpty(Model.About))
+                    {
+                        <div>
+                            <strong>About Company:</strong>
+                            <p class="text-muted">@Model.About</p>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <div class="card-custom">
+                <div class="card-header">
+                    <i class="fas fa-briefcase me-2"></i>Posted Opportunities
+                </div>
+                <div class="card-body">
+                    @if (Model.Opportunities != null && Model.Opportunities.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Title</th>
+                                        <th>Type</th>
+                                        <th>Applications</th>
+                                        <th>Posted Date</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var opp in Model.Opportunities)
+                                    {
+                                        <tr>
+                                            <td>@opp.Title</td>
+                                            <td><span class="badge bg-info">@opp.Type</span></td>
+                                            <td><span class="badge bg-primary">@opp.Applications.Count</span></td>
+                                            <td>@opp.PostedDate.ToString("MMM dd, yyyy")</td>
+                                            <td>
+                                                @if (opp.IsActive)
+                                                {
+                                                    <span class="badge-approved">Active</span>
+                                                }
+                                                else
+                                                {
+                                                    <span class="badge-rejected">Inactive</span>
+                                                }
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-center py-4">
+                            <i class="fas fa-inbox fa-3x text-muted mb-3"></i>
+                            <p class="text-muted">No opportunities posted yet</p>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
